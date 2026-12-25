@@ -1,10 +1,13 @@
 {
- "versao": "0.6.2",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.6.2.apk",
- "bytes": 30615434,
- "sha256": "a4f3cae2e2108f684fa388f62abe2e47e2a4c6406e985ed33872e35eb0ea07f4",
+ "versao": "0.7",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.7.apk",
+ "bytes": 31402934,
+ "sha256": "be648f7bb91ebf3f2c89e25fb5cab66d91918ee9e1a084d3a6c8c4b94963a5e9",
  "novidades": [
-  "Tela de atualização no menu",
-  "Jogo com o nome Rota dos Bikers"
+  "Mapa de satélite com zoom do estado até a rua",
+  "Pinos, filtros e busca de cidade",
+  "Painel novo com mini mapa, marcha e velocidade",
+  "Viagem rápida para lugares já visitados",
+  "Contador de ruas descobertas"
  ]
 }
