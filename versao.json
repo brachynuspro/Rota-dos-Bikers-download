@@ -1,12 +1,12 @@
 {
- "versao": "0.8.13",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.13.apk",
- "bytes": 31302527,
- "sha256": "6d9ee3c19125b8f61d26350d3ba9938b16a1ffb746db4058d9be7a1ea2de49d3",
+ "versao": "0.9.0",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.9.0.apk",
+ "bytes": 31373017,
+ "sha256": "9752f37025b72c831f2bd56e17bf41274dfa88c57e53969ad014b082b4f2814e",
  "novidades": [
-  "Ligue para o SAMU 192 e passe a localização: a ambulância busca o motoqueiro caído",
-  "O guincho da estrada leva a moto dele",
-  "App Puxa Moto: guincho para a sua moto, para onde você escolher",
-  "Moto detalhada e sons gravados, baixados como complemento"
+  "Estrada inteira de casa até a rota dos monumentos, sem cortes",
+  "Empurrar a moto e abastecer com o frentista",
+  "Carros e capacetes mais detalhados",
+  "Socorristas não atravessam mais os carros"
  ]
 }
