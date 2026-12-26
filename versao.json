@@ -1,11 +1,10 @@
 {
- "versao": "0.8.10",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.10.apk",
+ "versao": "0.8.11",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.11.apk",
  "bytes": 31427979,
- "sha256": "533ff407415b74c33b722dd69f2262ecd9b8c35515409da86d8771c56739f4d2",
+ "sha256": "1fcee17197297f50e7a9a873d7b27e68a29e00284bb17f98b17419fd337726ce",
  "novidades": [
-  "Moto caída: ele agacha, segura no guidão e no banco e levanta a moto",
-  "O capacete só vai para a moto depois que ela está de pé",
-  "Botão novo: Levantar a moto"
+  "Caramelos: menos cachorros, só nas ruas de dentro dos bairros",
+  "Estrada livre: eles não aparecem mais na rodovia nem nas avenidas"
  ]
 }
