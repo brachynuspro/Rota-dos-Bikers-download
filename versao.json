@@ -1,12 +1,12 @@
 {
- "versao": "0.8.5",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.5.apk",
- "bytes": 31440821,
- "sha256": "8ebee5c09e78bd649f579613af0c07082a77b841c88e071d1240e973cb395a87",
+ "versao": "0.8.6",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.6.apk",
+ "bytes": 31438585,
+ "sha256": "7733cb24c741afde0f111779163ac314fa95a5bda2049a816392ba6fb4c5dbc4",
  "novidades": [
-  "As ruas agora encostam na estrada e umas nas outras",
-  "Nenhum poste ou placa no meio da pista",
-  "Sinal biker: botão para cumprimentar, e os outros motoqueiros respondem",
-  "Caramelos nas quebradas, que correm atrás da moto e depois desistem"
+  "Crie seu personagem: nome, corpo, pele, cabelo, roupa e capacete",
+  "Menu novo com até 4 jogos salvos",
+  "Volte ao menu, salve e troque o visual pela pausa",
+  "Tela de configurações com som e vibração"
  ]
 }
