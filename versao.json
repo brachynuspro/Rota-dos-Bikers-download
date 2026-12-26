@@ -1,11 +1,11 @@
 {
- "versao": "0.8.3",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.3.apk",
- "bytes": 31423650,
- "sha256": "c144045de08cefe05bd0926fa96fad611600d6847ad253ade113b3d879b80a52",
+ "versao": "0.8.4",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.4.apk",
+ "bytes": 31448330,
+ "sha256": "e285c7d758d2509c19a4eafb9ce2f650e42a81916188dbd02af7d10c26018029",
  "novidades": [
-  "Acidente de verdade: piloto e moto caem separados, com faíscas",
-  "Outros motoqueiros na estrada, sozinhos ou em dupla",
-  "Motos se encostam de lado, balançam e podem cair"
+  "Queda muito mais real: o corpo não deforma e cada junta dobra só até onde deve",
+  "O piloto levanta do chão com movimento gravado de gente de verdade",
+  "Capacete não sai mais sozinho: botão para tirar e colocar"
  ]
 }
