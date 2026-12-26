@@ -34,4 +34,4 @@ Consulta das licenças: 26/12/2026.
 moto-1.pck: modelo de moto gerado no Thrixel (thrixel.com), CC BY 4.0, adaptado.
 carros-1.pck: modelos de carros gerados no Thrixel (thrixel.com), CC BY 4.0, adaptados.
 capacetes-1.pck: modelos de capacetes gerados no Thrixel (thrixel.com), CC BY 4.0, adaptados.
-casas-1.pck: texturas de parede e telha da Poly Haven (polyhaven.com), CC0; modelo próprio.
+casas-2.pck: texturas de parede e telha da Poly Haven (polyhaven.com), CC0; modelo próprio. Favelas: IBGE, Censo 2022. Áreas industriais: © contribuidores do OpenStreetMap (ODbL). Igrejas, escolas, hospitais e outros pontos: Overture Maps (CDLA Permissive 2.0).
