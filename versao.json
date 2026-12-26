@@ -1,11 +1,11 @@
 {
- "versao": "0.9.3",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.9.3.apk",
- "bytes": 31399117,
- "sha256": "c851dbce3d9aac6578460e9d3fc5729f9c81e03c2c09f712d5eeccbdf3400e78",
+ "versao": "0.9.4",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.9.4.apk",
+ "bytes": 31436817,
+ "sha256": "817e7b1a4fd6c010b212fec155e7f84ee6de4e96dfea242a981e56ddf3c500d8",
  "novidades": [
-  "Marginal Tietê de verdade: pistas de várias faixas, pontes e viadutos por cima do rio",
-  "Celular na mão sem tremer, com uma mão só",
-  "Mapa do celular sempre deitado, com as duas mãos"
+  "Vá para qualquer lugar: o GPS acha ruas e números do Brasil e traça o caminho pelas ruas reais",
+  "O mapa carrega em volta da moto, no caminho ou fora dele",
+  "Casas e fachadas novas nas ruas"
  ]
 }
