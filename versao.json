@@ -1,13 +1,12 @@
 {
- "versao": "0.7",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.7.apk",
- "bytes": 31402934,
- "sha256": "be648f7bb91ebf3f2c89e25fb5cab66d91918ee9e1a084d3a6c8c4b94963a5e9",
+ "versao": "0.8",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.apk",
+ "bytes": 31428050,
+ "sha256": "cd225418830aa172cea12a4844c4734a73e14f2b8faa28b352691570ccf951c3",
  "novidades": [
-  "Mapa de satélite com zoom do estado até a rua",
-  "Pinos, filtros e busca de cidade",
-  "Painel novo com mini mapa, marcha e velocidade",
-  "Viagem rápida para lugares já visitados",
-  "Contador de ruas descobertas"
+  "Estrada, árvores, céu e luz com visual novo",
+  "Jogo mais leve: cerca de metade dos triângulos na tela",
+  "Menos engasgos enquanto você pilota",
+  "Noite mais clara e farol mais forte"
  ]
 }
