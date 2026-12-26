@@ -1,12 +1,12 @@
 {
- "versao": "0.8.12",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.12.apk",
- "bytes": 31432075,
- "sha256": "c6e54aaa9d2cc101c21d49de3c058e503fd8c01bfdaee2da314a376eb9a5cd74",
+ "versao": "0.8.13",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.13.apk",
+ "bytes": 31302527,
+ "sha256": "6d9ee3c19125b8f61d26350d3ba9938b16a1ffb746db4058d9be7a1ea2de49d3",
  "novidades": [
-  "Freio dianteiro mais forte e freio traseiro em botão próprio, que fecha a curva",
-  "Molas e amortecedores se movem ao frear, acelerar e nos desníveis",
-  "Aviso do radar menor, embaixo do mapa",
-  "Quem vem atrás de você também freia melhor"
+  "Ligue para o SAMU 192 e passe a localização: a ambulância busca o motoqueiro caído",
+  "O guincho da estrada leva a moto dele",
+  "App Puxa Moto: guincho para a sua moto, para onde você escolher",
+  "Moto detalhada e sons gravados, baixados como complemento"
  ]
 }

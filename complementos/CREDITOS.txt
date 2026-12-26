@@ -1,0 +1,34 @@
+SONS DE ROTA DOS BIKERS: ORIGEM E LICENÇA
+
+Todas as gravações abaixo são CC0 1.0 (domínio público): podem ser usadas, alteradas, vendidas e
+redistribuídas sem pedir licença e sem crédito obrigatório. O crédito é um agradecimento.
+https://creativecommons.org/publicdomain/zero/1.0/deed.pt-br
+Os arquivos foram cortados, filtrados, misturados e nivelados para o jogo.
+Consulta das licenças: 26/12/2026.
+
+1. MOTOR DA MOTO (motor_a0 a motor_a5, motor_f0, motor_f1, arranque, pega, apaga)
+   "Single Cylinder Motorcycle", de richwise, no Freesound. CC0.
+   https://freesound.org/people/richwise/sounds/361407/
+
+2. KENNEY (kenney.nl), pacotes Impact Sounds, RPG Audio e Interface Sounds. CC0.
+   passo, passo_mato, passo_casa, corpo, tombo, encosta, cambio, mola, tranca, capacete, roupa,
+   porta_abre, porta_fecha, toque, volta, abre, bom, notificacao, atende, e partes de batida e carimbo.
+
+3. AUTORES DO OPENGAMEART (opengameart.org), pela coleção game-sound-effects 0.2.6. CC0.
+   latido, buzina, mata, noite, suporte, pagina, foto, radar, combustivel, oficina, spray, come, bebe,
+   e partes de batida e carimbo.
+
+4. AUTORES DO FREESOUND (freesound.org), do conjunto FSD50K, pela mesma coleção. CC0.
+   freio_tras, cidade, geladeira, portao, guincho, guincho_cabo.
+   Coleção dos itens 2, 3 e 4: https://www.npmjs.com/package/game-sound-effects
+   Ela não traz no pacote o nome do autor de cada gravação dos itens 3 e 4.
+
+5. The Motion Monkey, Retro Arcade Sounds. CC0. compra.
+   100 CC0 SFX (OpenGameArt). CC0. chave. https://opengameart.org/content/100-cc0-sfx
+   code4fukui, sound-cc0. CC0. chave_gira.
+   Coleção: https://www.npmjs.com/package/media-cut-workbench-sounds-sfx
+
+6. FEITOS PARA O JOGO, por cálculo, sem gravação de terceiros
+   vento, asfalto, terra, raspa, carro, sirene, chamada, freio_frente, estouro.
+
+moto-1.pck: modelo de moto gerado no Thrixel (thrixel.com), CC BY 4.0, adaptado.

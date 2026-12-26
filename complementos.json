@@ -1,0 +1,31 @@
+{
+ "pacotes": [
+  {
+   "id": "sons",
+   "nome": "Sons gravados",
+   "versao": 1,
+   "minimo": "0.8.13",
+   "bytes": 852196,
+   "sha256": "e42780c084474292a5c6e7e898456d25900373f05fbfa6741e9ba5c85f83d3a4",
+   "arquivo": "complementos/sons-1.pck"
+  },
+  {
+   "id": "moto",
+   "nome": "Moto detalhada",
+   "versao": 1,
+   "minimo": "0.8.13",
+   "bytes": 806716,
+   "sha256": "07793d20a46923f6938e36abbc3cabd4bf7221fd18a87f0f54b7c254dfe15a2b",
+   "arquivo": "complementos/moto-1.pck"
+  },
+  {
+   "id": "abertura",
+   "nome": "Artes da abertura",
+   "versao": 1,
+   "minimo": "0.8.13",
+   "bytes": 217476,
+   "sha256": "f0868e6d3369db91a3304d0070e9669b0b3695dc22160efdd785c65ad0e77fce",
+   "arquivo": "complementos/abertura-1.pck"
+  }
+ ]
+}
