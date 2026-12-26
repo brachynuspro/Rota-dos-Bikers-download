@@ -53,6 +53,15 @@
    "bytes": 462052,
    "sha256": "a8d8dec2025a7c2eeae2a8b954509e222835d1a1d127ebe879157961bf39241d",
    "arquivo": "complementos/capacetes-1.pck"
+  },
+  {
+   "id": "vias",
+   "nome": "Pontes e viadutos da Marginal",
+   "versao": 1,
+   "minimo": "0.9.3",
+   "bytes": 3718112,
+   "sha256": "4ada6778b9df86ee9ca8945e90822825df489ada517b544db80cacfb3a9ec845",
+   "arquivo": "complementos/vias-1.pck"
   }
  ]
 }
