@@ -1,10 +1,12 @@
 {
- "versao": "0.8.11",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.11.apk",
- "bytes": 31427979,
- "sha256": "1fcee17197297f50e7a9a873d7b27e68a29e00284bb17f98b17419fd337726ce",
+ "versao": "0.8.12",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.12.apk",
+ "bytes": 31432075,
+ "sha256": "c6e54aaa9d2cc101c21d49de3c058e503fd8c01bfdaee2da314a376eb9a5cd74",
  "novidades": [
-  "Caramelos: menos cachorros, só nas ruas de dentro dos bairros",
-  "Estrada livre: eles não aparecem mais na rodovia nem nas avenidas"
+  "Freio dianteiro mais forte e freio traseiro em botão próprio, que fecha a curva",
+  "Molas e amortecedores se movem ao frear, acelerar e nos desníveis",
+  "Aviso do radar menor, embaixo do mapa",
+  "Quem vem atrás de você também freia melhor"
  ]
 }
