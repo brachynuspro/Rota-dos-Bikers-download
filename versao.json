@@ -1,13 +1,13 @@
 {
- "versao": "0.8.8",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.8.apk",
- "bytes": 31390490,
- "sha256": "a9e7a5fffff3098a7f66d41643c1a4910ec603b0689b9d5e2948584c466d6a74",
+ "versao": "0.8.9",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.9.apk",
+ "bytes": 31423883,
+ "sha256": "9beb3195f0783fc954dbf74857af2bb6144ca368688d285c900b9f28cbf1ec8f",
  "novidades": [
-  "1ª pessoa realista: mãos nas manoplas e painel que acende",
-  "Ligue a moto na chave antes de sair",
-  "Saque o celular, digite a senha e prenda no guidão",
-  "Embreagem, freio e marcha com mãos e pés",
-  "Celular no guidão mostra o caminho"
+  "Sete radares da SP-332, nos quilômetros da vida real, com placa e aviso antes",
+  "Multa com foto, local, valor e pontos na habilitação",
+  "App Trânsito na Mão para ver e pagar as multas",
+  "Banco do Asfalto com saldo, cartão de crédito, empréstimo e Pix",
+  "Tela inicial do celular refeita"
  ]
 }
