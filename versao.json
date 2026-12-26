@@ -1,10 +1,9 @@
 {
- "versao": "0.9.1",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.9.1.apk",
- "bytes": 31352979,
- "sha256": "a0e737dec5c1495332eeffe178b44d921834136b257f9db2a41494767056928e",
+ "versao": "0.9.2",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.9.2.apk",
+ "bytes": 31374111,
+ "sha256": "bacd9ba99f28a08d509c86c301ef9f03764c20fb40edd59e9b670fcbe815063c",
  "novidades": [
-  "Entrar nas lojas, comer, e dormir em hotel, pousada e motel",
-  "Mãos e braços dos personagens corrigidos"
+  "Celular novo na mão, em primeira pessoa, com todos os aplicativos na tela dele"
  ]
 }
