@@ -62,6 +62,15 @@
    "bytes": 3718112,
    "sha256": "4ada6778b9df86ee9ca8945e90822825df489ada517b544db80cacfb3a9ec845",
    "arquivo": "complementos/vias-1.pck"
+  },
+  {
+   "id": "casas",
+   "nome": "Casas e fachadas",
+   "versao": 1,
+   "minimo": "0.9.4",
+   "bytes": 1086496,
+   "sha256": "611b5486796187cd50911f0639c6a98f031708da23caa0d3c395cdffe6068127",
+   "arquivo": "complementos/casas-1.pck"
   }
  ]
 }
