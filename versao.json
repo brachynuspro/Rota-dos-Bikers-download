@@ -1,12 +1,13 @@
 {
- "versao": "0.8",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.apk",
- "bytes": 31428050,
- "sha256": "cd225418830aa172cea12a4844c4734a73e14f2b8faa28b352691570ccf951c3",
+ "versao": "0.8.1",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.1.apk",
+ "bytes": 31432146,
+ "sha256": "5a8490ef6b4f85f22205fba646a1500c044fa802f2de07fc37c876ee4375710a",
  "novidades": [
-  "Estrada, árvores, céu e luz com visual novo",
-  "Jogo mais leve: cerca de metade dos triângulos na tela",
-  "Menos engasgos enquanto você pilota",
-  "Noite mais clara e farol mais forte"
+  "A moto vira assim que você mexe o dedo",
+  "Ajuda nas curvas, com três níveis",
+  "Direção por dedo, setas ou inclinando o celular",
+  "Acelerador e freio mais fáceis de acertar",
+  "Botão para voltar à rua quando a moto fica presa"
  ]
 }
