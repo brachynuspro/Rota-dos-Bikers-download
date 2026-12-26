@@ -1,13 +1,11 @@
 {
- "versao": "0.8.9",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.9.apk",
- "bytes": 31423883,
- "sha256": "9beb3195f0783fc954dbf74857af2bb6144ca368688d285c900b9f28cbf1ec8f",
+ "versao": "0.8.10",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.10.apk",
+ "bytes": 31427979,
+ "sha256": "533ff407415b74c33b722dd69f2262ecd9b8c35515409da86d8771c56739f4d2",
  "novidades": [
-  "Sete radares da SP-332, nos quilômetros da vida real, com placa e aviso antes",
-  "Multa com foto, local, valor e pontos na habilitação",
-  "App Trânsito na Mão para ver e pagar as multas",
-  "Banco do Asfalto com saldo, cartão de crédito, empréstimo e Pix",
-  "Tela inicial do celular refeita"
+  "Moto caída: ele agacha, segura no guidão e no banco e levanta a moto",
+  "O capacete só vai para a moto depois que ela está de pé",
+  "Botão novo: Levantar a moto"
  ]
 }
