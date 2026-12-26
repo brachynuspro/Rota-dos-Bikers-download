@@ -1,12 +1,10 @@
 {
- "versao": "0.9.0",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.9.0.apk",
- "bytes": 31373017,
- "sha256": "9752f37025b72c831f2bd56e17bf41274dfa88c57e53969ad014b082b4f2814e",
+ "versao": "0.9.1",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.9.1.apk",
+ "bytes": 31352979,
+ "sha256": "a0e737dec5c1495332eeffe178b44d921834136b257f9db2a41494767056928e",
  "novidades": [
-  "Estrada inteira de casa até a rota dos monumentos, sem cortes",
-  "Empurrar a moto e abastecer com o frentista",
-  "Carros e capacetes mais detalhados",
-  "Socorristas não atravessam mais os carros"
+  "Entrar nas lojas, comer, e dormir em hotel, pousada e motel",
+  "Mãos e braços dos personagens corrigidos"
  ]
 }

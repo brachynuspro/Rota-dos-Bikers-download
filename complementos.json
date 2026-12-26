@@ -28,6 +28,15 @@
    "arquivo": "complementos/abertura-1.pck"
   },
   {
+   "id": "abertura2",
+   "nome": "Mais uma arte da abertura",
+   "versao": 1,
+   "minimo": "0.9.1",
+   "bytes": 118196,
+   "sha256": "6082c4a4bd6dad7d681772bf5e69cbbfd659376a6219e30968bf207d5b1bc104",
+   "arquivo": "complementos/abertura2-1.pck"
+  },
+  {
    "id": "carros",
    "nome": "Carros detalhados",
    "versao": 1,
