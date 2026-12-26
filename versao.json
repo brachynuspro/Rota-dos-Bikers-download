@@ -1,13 +1,13 @@
 {
- "versao": "0.8.7",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.7.apk",
- "bytes": 31443527,
- "sha256": "9cdf8b18fbd0327018820baf98f8609e2e2987e80940ad189ccf64751a8feaf7",
+ "versao": "0.8.8",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.8.apk",
+ "bytes": 31390490,
+ "sha256": "a9e7a5fffff3098a7f66d41643c1a4910ec603b0689b9d5e2948584c466d6a74",
  "novidades": [
-  "Escolha sua casa: cidade, rua e número, em todo o Brasil",
-  "Seu bairro com ruas, construções e morros reais",
-  "Casa por dentro: geladeira, cama, sofá e guarda-roupa",
-  "Viagem entre a sua casa e a rota dos monumentos",
-  "Jogos antigos mudam de casa em Configurações"
+  "1ª pessoa realista: mãos nas manoplas e painel que acende",
+  "Ligue a moto na chave antes de sair",
+  "Saque o celular, digite a senha e prenda no guidão",
+  "Embreagem, freio e marcha com mãos e pés",
+  "Celular no guidão mostra o caminho"
  ]
 }
