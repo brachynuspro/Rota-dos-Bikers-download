@@ -1,12 +1,13 @@
 {
- "versao": "0.8.6",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.6.apk",
- "bytes": 31438585,
- "sha256": "7733cb24c741afde0f111779163ac314fa95a5bda2049a816392ba6fb4c5dbc4",
+ "versao": "0.8.7",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.7.apk",
+ "bytes": 31443527,
+ "sha256": "9cdf8b18fbd0327018820baf98f8609e2e2987e80940ad189ccf64751a8feaf7",
  "novidades": [
-  "Crie seu personagem: nome, corpo, pele, cabelo, roupa e capacete",
-  "Menu novo com até 4 jogos salvos",
-  "Volte ao menu, salve e troque o visual pela pausa",
-  "Tela de configurações com som e vibração"
+  "Escolha sua casa: cidade, rua e número, em todo o Brasil",
+  "Seu bairro com ruas, construções e morros reais",
+  "Casa por dentro: geladeira, cama, sofá e guarda-roupa",
+  "Viagem entre a sua casa e a rota dos monumentos",
+  "Jogos antigos mudam de casa em Configurações"
  ]
 }
