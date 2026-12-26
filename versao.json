@@ -1,12 +1,11 @@
 {
- "versao": "0.8.2",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.2.apk",
- "bytes": 31398646,
- "sha256": "b7c8c3ce57e3a75476792e6371e2bb949c965af96f7d3d927f96ff73ffa6cdca",
+ "versao": "0.8.3",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.8.3.apk",
+ "bytes": 31423650,
+ "sha256": "c144045de08cefe05bd0926fa96fad611600d6847ad253ade113b3d879b80a52",
  "novidades": [
-  "Abertura com cinco fundos em ordem sorteada",
-  "Logo e ícone novos, no estilo placa de moto",
-  "Carimbo novo de Jundiaí e os 11 próximos no livro",
-  "Botão Voltar para a rua acerta o caminho em becos"
+  "Acidente de verdade: piloto e moto caem separados, com faíscas",
+  "Outros motoqueiros na estrada, sozinhos ou em dupla",
+  "Motos se encostam de lado, balançam e podem cair"
  ]
 }
