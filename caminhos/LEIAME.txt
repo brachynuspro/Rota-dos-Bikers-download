@@ -1,0 +1,3 @@
+Caminho de cada rua importante do Brasil ate o comeco da rota do jogo, em quadrados de 0,25 grau.
+O jogo baixa so os quadrados por onde a viagem passa. Nao apagar: a estrada entre a casa e a rota depende desta pasta.
+Dados: (c) contribuidores do OpenStreetMap, licenca ODbL, via Overture Maps.
