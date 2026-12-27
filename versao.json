@@ -1,11 +1,11 @@
 {
- "versao": "0.9.6",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.9.6.apk",
- "bytes": 31417435,
- "sha256": "904e90df5d0caf10de610e903d18aff7f3db7c69e6e23d45f464fee279762116",
+ "versao": "0.9.7",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.9.7.apk",
+ "bytes": 31434026,
+ "sha256": "b4ea74908cb7d7ba8841c7070790d1f5a4427400875d76e4c31d4db2337a62d8",
  "novidades": [
-  "Corrige um travamento que podia parar o jogo perto das casas",
-  "Viagem longa com bem menos engasgos e mapas preparados com antecedência",
-  "A configuração de gráficos escolhida não muda mais sozinha"
+  "Mapas no aparelho: baixe a Grande São Paulo (60 MB) nas configurações",
+  "Viagens longas nessa região carregam mais rápido, com menos internet",
+  "Com o mapa baixado, dá para viajar sem internet"
  ]
 }
