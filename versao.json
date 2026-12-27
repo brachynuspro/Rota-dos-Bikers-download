@@ -1,12 +1,11 @@
 {
- "versao": "0.9.5",
- "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.9.5.apk",
+ "versao": "0.9.6",
+ "apk": "https://github.com/brachynuspro/livro-das-estradas-download/raw/main/RotaDosBikers-0.9.6.apk",
  "bytes": 31417435,
- "sha256": "27cceb3a6596ddd41ca3d0d4c48b57cdfb0c93482e082ed55c5991e1dd01b0a8",
+ "sha256": "904e90df5d0caf10de610e903d18aff7f3db7c69e6e23d45f464fee279762116",
  "novidades": [
-  "Mapa novo no celular, desenhado, que inclina e gira com a moto",
-  "Nome das ruas e a próxima virada em cima do mapa",
-  "Favelas onde o IBGE marca, com casas de bloco e laje",
-  "Prédios, galpões, igrejas, escolas, hospitais e delegacias pelos dados do mapa real"
+  "Corrige um travamento que podia parar o jogo perto das casas",
+  "Viagem longa com bem menos engasgos e mapas preparados com antecedência",
+  "A configuração de gráficos escolhida não muda mais sozinha"
  ]
 }
